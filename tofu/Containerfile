@@ -18,7 +18,7 @@
 FROM --platform=$BUILDPLATFORM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS fetch
 
 # renovate: datasource=github-releases depName=opentofu/opentofu extractVersion=^v(?<version>.*)$
-ARG TOFU_VERSION=1.13.12
+ARG TOFU_VERSION=1.13.13
 # The provider is the OpenTofu registry's build of hashicorp/vault, i.e. what
 # `tofu init` installs for registry.opentofu.org/hashicorp/vault.
 # renovate: datasource=github-releases depName=opentofu/terraform-provider-vault extractVersion=^v(?<version>.*)$
